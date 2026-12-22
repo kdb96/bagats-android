@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bagats (בג״ץ)</string>
+    <string name="error_icon_description">שגיאת חיבור</string>
+    <string name="error_title">לא ניתן לטעון את העמוד</string>
+    <string name="error_message_default">נא לבדוק את החיבור לאינטרנט ולנסות שוב.</string>
+    <string name="error_ssl_message">לא ניתן ליצור חיבור מאובטח אל bagats.org.il.</string>
+    <string name="retry">נסה שוב</string>
+    <string name="downloading_file">מוריד קובץ…</string>
+    <string name="download_started">מתחיל הורדה של %1$s</string>
+    <string name="download_failed">לא ניתן להתחיל את ההורדה.</string>
+    <string name="no_browser_found">לא נמצאה אפליקציה לפתיחת הקישור.</string>
+</resources>

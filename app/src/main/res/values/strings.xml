@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bagats (בג״ץ)</string>
+    <string name="error_icon_description">Connection error</string>
+    <string name="error_title">Unable to load page</string>
+    <string name="error_message_default">Please check your internet connection and try again.</string>
+    <string name="error_ssl_message">A secure connection to bagats.org.il could not be established.</string>
+    <string name="retry">Try again</string>
+    <string name="downloading_file">Downloading file…</string>
+    <string name="download_started">Downloading %1$s</string>
+    <string name="download_failed">Unable to start download.</string>
+    <string name="no_browser_found">No app found to open this link.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bagats_primary">#1B4F72</color>
+    <color name="bagats_on_primary">#FFFFFF</color>
+    <color name="progress_track">#261B4F72</color>
+    <color name="ic_launcher_background">#1B4F72</color>
+</resources>
