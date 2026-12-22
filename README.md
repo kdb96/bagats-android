@@ -28,4 +28,4 @@ The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## CI/CD
 
-GitHub Actions workflow [`.github/workflows/build.yml`](.github/workflows/build.yml) runs on pushes to `main` and manual `workflow_dispatch`, installs the Android 34 SDK components via `sdkmanager`, builds `./gradlew assembleDebug`, and uploads the APK artifact named `bagats-debug-apk`.
+GitHub Actions workflow [`.github/workflows/build.yml`](.github/workflows/build.yml) runs on pushes to `main` and manual `workflow_dispatch`, installs the Android 34 SDK components via `sdkmanager`, builds `./gradlew assembleDebug`, uploads the Actions artifact named `bagats-debug-apk`, and publishes `app-debug.apk` directly to the `latest-debug` GitHub Release.
